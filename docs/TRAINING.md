@@ -21,12 +21,6 @@ python -m src.run_ablation --dataset openox_sao2 --experiments external_h4_all -
 Use --dataset openox_spo2 for continuous SpO2 or --dataset
 openox_sao2_spo2 for synchronized dual-target output.
 
-## Machine-learning baselines
-
-~~~bash
-python -m src.run_ml_h_baselines --datasets glucose --ml-models rf extratrees gbr linear_svr --feature-sets raw raw_h --n-split 5 --glucose-spo2-target --data-path data/glucose --load-cache
-~~~
-
 ## Outputs
 
 Each deep-learning run is saved immediately under outputs/YYYY-MM-DD/.
