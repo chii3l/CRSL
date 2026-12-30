@@ -14,13 +14,13 @@ python -m src.run_ablation --dataset glucose --experiments h4a0_paper_backbones 
 All ten paper baselines and paired CRSL variants, five folds:
 
 ~~~bash
-python -m src.run_ablation --dataset glucose --experiments h4a0_paper_backbones --gpu 0 --epochs 500 --n-split 5 --batch-size 256 --modal-mask 11100 --ppg-mask 111111 --glucose-split record --glucose-test-size 0.2 --glucose-random-state 2 --glucose-aux-spo2 --data-path data/glucose --load-cache --deterministic-training --training-seed 2026
+python -m src.run_ablation --dataset glucose --experiments h4a0_paper_backbones --gpu 0 --epochs 500 --n-split 5 --batch-size 256 --modal-mask 11100 --ppg-mask 111111  --glucose-test-size 0.2 --glucose-random-state 2 --glucose-aux-spo2 --data-path data/glucose --load-cache --deterministic-training --training-seed 2026
 ~~~
 
 Compact ResNet1D ablation:
 
 ~~~bash
-python -m src.run_ablation --dataset glucose --experiments resnet_h4_compact_ablation --gpu 0 --epochs 500 --n-split 5 --batch-size 256 --modal-mask 11100 --ppg-mask 111111 --glucose-split record --glucose-aux-spo2 --data-path data/glucose --load-cache --deterministic-training --training-seed 2026
+python -m src.run_ablation --dataset glucose --experiments resnet_h4_compact_ablation --gpu 0 --epochs 500 --n-split 5 --batch-size 256 --modal-mask 11100 --ppg-mask 111111  --glucose-aux-spo2 --data-path data/glucose --load-cache --deterministic-training --training-seed 2026
 ~~~
 
 ## Phone-camera SpO2
